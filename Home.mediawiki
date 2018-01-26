@@ -1,0 +1,4 @@
+Welcome to the DevopsHamilton wiki!
+
+This is the exploration of the possibility of instituting a local community for the advancement of FOSS.
+
